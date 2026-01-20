@@ -470,6 +470,7 @@ img {
 }
 
 .footer-label {
+  display: block;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
@@ -482,9 +483,19 @@ img {
   border-radius: 4px;
   width: 264px;
   height: 40px;
+  padding: 8px 16px;
+  color: #ffffff;
   background-color: #2e2f42;
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+  transition-property: border-color;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
+.footer-input:focus {
+  border-color: #4d5ae5;
+  outline: none;
+}
+
 .footer-input::placeholder {
   font: 400;
   font-size: 14px;
@@ -501,8 +512,6 @@ img {
   cursor: pointer;
   border-radius: 4px;
   padding: 8px 24px;
-  width: 165px;
-  height: 40px;
   border: none;
   color: #fff;
   background-color: #4d5ae5;
