@@ -427,9 +427,19 @@
                     </div>
                     <div class="modal-form-field">
                         <label class="modal-label" for="user-comment">Comment</label>
-                        <div class="modal-input-wrapper">
-                            <input class="modal-input-textarea" type="textarea" id="user-comment" name="user-comment" placeholder="Text input"/>
+                        <div class="modal-textarea-wrapper">
+                            <textarea class="modal-input-textarea" id="user-comment" name="user-comment" placeholder="Text input"></textarea>
                         </div>
+                    </div>
+                    <div class="modal-checkbox-wrapper">
+                        <input class="modal-checkbox-input visually-hidden" type="checkbox" id="privacy-checkbox" name="privacy-checkbox" required value="true"/>
+                        <label class="modal-checkbox-label" for="privacy-checkbox">
+                        <span class="modal-custom-checkbox">
+                            <svg class="modal-checkbox-icon" width="10" height="8">
+                              <use href="./images/icons.svg#icon-click"></use>
+                            </svg>
+                        </span>
+                        I accept the terms and conditions of the <a class="modal-privacy-link" href="">Privacy Policy</a></label>
                     </div>
                     <button class="modal-submit-button" type="button">Send</button>
                 </form>

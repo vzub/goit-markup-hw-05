@@ -618,19 +618,20 @@ img {
   display: block;
   font-weight: 400;
   font-size: 12px;
-  line-height: 117%;
+  line-height: 1.17;
   letter-spacing: 0.04em;
   color: #8e8f99;
 }
 .modal-input-wrapper {
-  border: 1px solid #4d5ae5;
+  border: 1px solid #2e2f42;
   border-radius: 4px;
   width: 360px;
   height: 40px;
   position: relative;
 }
 .modal-input {
-  border: none;
+  border: 1px solid #2e2f42;
+  border-radius: 4px;
   width: 100%;
   height: 100%;
   padding: 0 38px;
@@ -642,10 +643,10 @@ img {
 }
 
 .modal-input-textarea {
-  border: none;
+  border: 1px solid #2e2f42;
+  border-radius: 4px;
   width: 100%;
-  height: 100%;
-  padding: 16 8px;
+  padding: 8px 16px;
   font-weight: 400;
   font-size: 14px;
   line-height: 1.5;
@@ -661,5 +662,47 @@ img {
   left: 12px;
   transform: translateY(-50%);
 }
+
+.modal-checkbox-wrapper {
+}
+.modal-checkbox-input:checked + .modal-checkbox-label > .modal-custom-checkbox {
+  fill: #f4f4fd;
+  background-color: #404bbf;
+  border: none;
+}
+
+.modal-checkbox-label {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  color: #8e8f99;
+}
+.modal-privacy-link {
+  line-height: 1.33;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  color: #4d5ae5;
+}
+
+.modal-custom-checkbox {
+  border-radius: 2px;
+  fill: #404bbf;
+  border: 1px solid;
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-checkbox-icon {
+  fill: #f4f4fd;
+}
+.modal-checkbox-label {
+}
+.modal-checkbox-text {
+}
+
 .modal-submit-button {
 }
