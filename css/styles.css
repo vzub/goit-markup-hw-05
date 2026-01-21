@@ -627,6 +627,7 @@ img {
   border-radius: 4px;
   width: 360px;
   height: 40px;
+  position: relative;
 }
 .modal-input {
   border: none;
@@ -655,10 +656,10 @@ img {
 }
 
 .modal-input-icon {
-  /* position: absolute;
+  position: absolute;
   top: 50%;
   left: 12px;
-  transform: translateY(-50%); */
+  transform: translateY(-50%);
 }
 .modal-submit-button {
 }
