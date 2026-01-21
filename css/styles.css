@@ -465,17 +465,23 @@ img {
   flex-direction: column;
 }
 
-.form-footer {
-  margin-bottom: 16px;
-}
-
-.footer-label {
-  display: block;
+.footer-subscribe-title {
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.footer-label {
+  display: block;
+}
+
+.footer-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 24px;
 }
 
 .footer-input {
@@ -504,6 +510,8 @@ img {
   color: #ffffff;
 }
 .footer-subscribe-button {
+  display: flex;
+  align-items: center;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
@@ -511,8 +519,7 @@ img {
   cursor: pointer;
   border-radius: 4px;
   padding: 8px 24px;
-  margin-left: 24px;
-  width: 165px;
+  min-width: 165px;
   height: 40px;
   border: none;
   color: #fff;
@@ -528,7 +535,7 @@ img {
 
 .footer-subscribe-icon {
   fill: #fff;
-  padding-left: 8px;
+  margin-left: 16px;
 }
 
 .backdrop {
@@ -569,4 +576,89 @@ img {
   background-color: #fcfcfc;
   border-radius: 4px;
   transform: translate(-50%, -50%);
+}
+
+.modal-close-button {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background-color: #e7e9fc;
+  border: 1px solid #8e8f99;
+  border-radius: 50%;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.close-button-icon {
+  fill: #2e2f42;
+}
+.modal-text {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #2e2f42;
+  padding-top: 72px;
+  margin-bottom: 16px;
+}
+.modal-form-container {
+  display: flex;
+  justify-content: flex-start;
+  padding: 0 24px;
+}
+.modal-form {
+}
+.modal-form-field {
+}
+.modal-label {
+  display: block;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 117%;
+  letter-spacing: 0.04em;
+  color: #8e8f99;
+}
+.modal-input-wrapper {
+  border: 1px solid #4d5ae5;
+  border-radius: 4px;
+  width: 360px;
+  height: 40px;
+}
+.modal-input {
+  border: none;
+  width: 100%;
+  height: 100%;
+  padding: 0 38px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+}
+
+.modal-input-textarea {
+  border: none;
+  width: 100%;
+  height: 100%;
+  padding: 16 8px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+  resize: none;
+  min-height: 120px;
+}
+
+.modal-input-icon {
+  /* position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%); */
+}
+.modal-submit-button {
 }
