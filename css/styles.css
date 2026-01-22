@@ -631,6 +631,7 @@ img {
 }
 .modal-input {
   border: 1px solid #2e2f42;
+  outline: none;
   border-radius: 4px;
   width: 100%;
   height: 100%;
@@ -640,6 +641,9 @@ img {
   line-height: 1.5;
   letter-spacing: 0.04em;
   color: #2e2f42;
+  transition-property: border-color;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .modal-input-textarea {
@@ -653,7 +657,20 @@ img {
   letter-spacing: 0.04em;
   color: #2e2f42;
   resize: none;
+  outline: none;
   min-height: 120px;
+  transition-property: fill;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+.modal-input-textarea:focus {
+  border-color: #4d5ae5;
+  outline: none;
+}
+
+.modal-input:focus {
+  border-color: #4d5ae5;
+  outline: none;
 }
 
 .modal-input-icon {
@@ -661,9 +678,17 @@ img {
   top: 50%;
   left: 12px;
   transform: translateY(-50%);
+  transition-property: fill;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+.modal-input:focus + .modal-input-icon {
+  fill: #4d5ae5;
 }
 
 .modal-checkbox-wrapper {
+  margin-top: 16px;
+  margin-bottom: 24px;
 }
 .modal-checkbox-input:checked + .modal-checkbox-label > .modal-custom-checkbox {
   fill: #f4f4fd;
@@ -699,10 +724,30 @@ img {
 .modal-checkbox-icon {
   fill: #f4f4fd;
 }
-.modal-checkbox-label {
-}
-.modal-checkbox-text {
-}
-
 .modal-submit-button {
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 16px 32px;
+  width: 169px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+  border: none;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.04em;
+  text-align: center;
+  color: #ffffff;
+  background-color: #4d5ae5;
+  transition-property: background-color;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+.modal-submit-button:hover,
+.modal-submit-button:focus {
+  background-color: #404bbf;
 }
