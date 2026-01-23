@@ -497,8 +497,15 @@ img {
   transition-duration: 250ms;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
+.footer-input::placeholder {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 2;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+}
 .footer-input:focus {
-  border-color: #4d5ae5;
+  border-color: #31d0aa;
   outline: none;
 }
 
@@ -530,7 +537,7 @@ img {
 }
 .footer-subscribe-button:hover,
 .footer-subscribe-button:focus {
-  background-color: #404bbf;
+  background-color: #31d0aa;
 }
 
 .footer-subscribe-icon {
@@ -591,9 +598,21 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
+  transition-property: background-color;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 .close-button-icon {
   fill: #2e2f42;
+  transition-property: fill;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+.modal-close-button:hover {
+  background-color: #404bbf;
+}
+.close-button-icon:hover {
+  fill: #ffffff;
 }
 .modal-text {
   font-weight: 500;
@@ -617,6 +636,7 @@ img {
   line-height: 1.17;
   letter-spacing: 0.04em;
   color: #8e8f99;
+  margin-bottom: 4px;
 }
 .modal-input-wrapper {
   border: 1px solid #2e2f42;
@@ -624,6 +644,7 @@ img {
   width: 360px;
   height: 40px;
   position: relative;
+  margin-bottom: 8px;
 }
 .modal-input {
   border: 1px solid #2e2f42;
@@ -715,6 +736,7 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  margin-right: 8px;
 }
 
 .modal-checkbox-icon {
