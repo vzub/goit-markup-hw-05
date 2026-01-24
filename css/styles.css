@@ -576,6 +576,8 @@ img {
   left: 50%;
   width: 408px;
   min-height: 584px;
+  padding: 72px 24px 20px;
+
   box-shadow:
     0 1px 1px 0 rgba(0, 0, 0, 0.14),
     0 1px 3px 0 rgba(0, 0, 0, 0.12),
@@ -611,7 +613,7 @@ img {
 .modal-close-button:hover {
   background-color: #404bbf;
 }
-.close-button-icon:hover {
+.modal-close-button .close-button-icon {
   fill: #ffffff;
 }
 .modal-text {
@@ -621,13 +623,11 @@ img {
   letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
-  padding-top: 72px;
   margin-bottom: 16px;
 }
 .modal-form-container {
   display: flex;
   justify-content: flex-start;
-  padding: 0 24px;
 }
 .modal-label {
   display: block;
