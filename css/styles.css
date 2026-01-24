@@ -610,10 +610,11 @@ img {
   transition-duration: 250ms;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
-.modal-close-button:hover {
+.modal-close-button:hover,
+.modal-close-button:focus {
   background-color: #404bbf;
 }
-.modal-close-button .close-button-icon {
+.modal-close-button:hover .close-button-icon {
   fill: #ffffff;
 }
 .modal-text {
@@ -639,7 +640,6 @@ img {
   margin-bottom: 4px;
 }
 .modal-input-wrapper {
-  border: 1px solid #2e2f42;
   border-radius: 4px;
   width: 360px;
   height: 40px;
@@ -676,7 +676,7 @@ img {
   resize: none;
   outline: none;
   min-height: 120px;
-  transition-property: fill;
+  transition-property: border-color;
   transition-duration: 250ms;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
